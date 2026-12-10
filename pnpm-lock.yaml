@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@rocicorp/zero':
-        specifier: 1.13.0-canary.11
-        version: 1.13.0-canary.11(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
+        specifier: 1.13.0-canary.12
+        version: 1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))
       jose:
         specifier: ^5.9.6
         version: 5.10.0
@@ -1319,8 +1319,8 @@ packages:
     engines: {node: 22.x || 24.x}
     hasBin: true
 
-  '@rocicorp/zero@1.13.0-canary.11':
-    resolution: {integrity: sha512-gVdfHrbwPe2WwuwMP4Qxg6gZMVGEqmS71qeBKc06usbkjlAqUmnNydRLi3flfuQ7FvHkjcxne0HXYc/YisRm8g==}
+  '@rocicorp/zero@1.13.0-canary.12':
+    resolution: {integrity: sha512-8CYdWAhV0626+z5o0cyuHt+Xb8oRMnxj8N3tbnquVfIzDaJXGiyk3PUbdTpAyMuZLM9hzT/d0HbBgROPKwJbPw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -4886,7 +4886,7 @@ snapshots:
     dependencies:
       node-gyp-build: 4.8.4
 
-  '@rocicorp/zero@1.13.0-canary.11(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))':
+  '@rocicorp/zero@1.13.0-canary.12(@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1))':
     dependencies:
       '@badrap/valita': 0.5.5
       '@databases/escape-identifier': 1.0.3
